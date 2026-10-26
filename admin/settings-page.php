@@ -1,5 +1,11 @@
 <div class="wrap">
     <h1>تنظیمات پشتیبات</h1>
+    <?php if (isset($_GET['settings-updated']) && $_GET['settings-updated']) : ?>
+        <div class="notice notice-success is-dismissible">
+            <p>تغییرات با موفقیت ثبت شد.</p>
+        </div>
+    <?php endif; ?>
+    <?php settings_errors(); ?>
 
     <form method="post" action="options.php">
 
